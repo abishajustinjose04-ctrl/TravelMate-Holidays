@@ -46,21 +46,6 @@ TravelMate/
 
 No installation or server setup is required.
 
-## 📸 Screenshots
-
-You can add screenshots here by uploading them to your repository.
-
-Example:
-
-```
-screenshots/homepage.png
-```
-
-Then display them like this:
-
-```md
-![Home Page](screenshots/homepage.png)
-```
 
 ## 🎯 Future Improvements
 
